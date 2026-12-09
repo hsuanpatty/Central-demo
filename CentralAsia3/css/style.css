@@ -834,11 +834,11 @@ p {
     border-top: 1px solid #f0f0f0;
     align-items: center;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 8px;
   }
 
   .card-d h3 {
-    font-size: 16px;
+    font-size: 15.5px;
   }
 }
 
