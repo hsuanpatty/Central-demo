@@ -842,6 +842,12 @@ p {
   }
 }
 
+@media (min-width: 1296px) and (max-width: 1399px) {
+    .card-d h3 {
+        font-size: 15px;
+    }
+}
+
 @media (max-width: 1199.98px) {
     .card-d h3 > span {
     font: 23px 微軟正黑體;
